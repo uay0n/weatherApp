@@ -1,0 +1,66 @@
+/* weather.css */
+main {
+    background-image: url(../images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    width: var(--backgrond-width); min-height: var(--backgrond-height);
+    margin: 0 auto;
+    display: flex; flex-flow: column nowrap;
+    justify-content:  space-between;
+    position: relative;
+}
+/* top */
+main .top {
+    text-align: center;
+    display: flex; flex-flow: column nowrap;
+    align-items: center; padding-top: var(--spacing-xxlg);
+}
+main .top * {
+    color: var(--color-font);
+    padding-bottom: var(--spacing-sm);
+}
+main .top p {
+    font-size: var(--font-size-contents);}
+main .top .pst {font-size: var(--font-size-titlem);}
+main .top .weather {
+    font-size: var(--font-size-titlel);
+    padding-bottom: var(--spacing-lg);
+}
+main .top .info {
+    width: 160px;
+    display: flex; flex-flow: row wrap;
+    justify-content: center; margin: 0 auto;
+}
+main .top .info li .temper {
+    width: 100%;
+    font-size: var(--font-size-contentm);}
+main .top .info .max {width: 50%; padding-right: 5px;}
+main .top .info .min {width: 50%;}
+/* bottom */
+main .btm {
+    overflow-x: auto;
+    width: var(--backgrond-width);
+
+}
+main .btm * {color: var(--color-font);}
+main .btm .notice {
+    font-size: var(--font-size-sbtit);
+    text-align: center;
+    padding-bottom: var(--spacing-lg);
+    position: sticky; left: 0; top: 0; width: 100%;
+}
+main .btm .time_wrap {
+    display: flex; flex-flow: row nowrap;
+    padding: var(--spacing-lg) var(--spacing-md) var(--spacing-xlg);
+    background-color: var(--background-color-b);
+    width: max-content; gap: 32px;
+}
+main .btm .time_wrap * {font-size: var(--font-size-sbtit);}
+main .btm .time_wrap li {
+    display: flex; flex-flow: column nowrap;
+    align-items: center; gap: 4px;
+    width: calc(100%3);
+}
+main .btm .time_wrap li .time {}
+main .btm .time_wrap li img {width: 24px; height: 24px;}
+main .btm .time_wrap li .temperature {}

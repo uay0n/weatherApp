@@ -1,0 +1,29 @@
+/* weather.var.css */
+:root {
+    /* 색상 */
+    --color-font:#fff;
+    --background-color-b: rgba(48,102,141,0.58);
+    /* 글자 */
+    --font-size-sbtit:0.875em;
+    --font-size-titlem:2em;
+    --font-size-titlel:3.375em;
+    --font-size-contentm:1em;
+    --font-size-contents:0.875em;
+    --font-size-titles:0.938em;
+
+    --font-weight-regular: 400; /*기본*/
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+
+    /* 크기 */
+    --backgrond-width: 402px;
+    --backgrond-height: 874px;
+    /* 여백 */
+    --spacing-sm: 9px;
+    --spacing-md: 15px;
+    --spacing-lg: 20px;
+    --spacing-xlg: 50px;
+    --spacing-xxlg: 90px;
+
+    /* 기타 */
+}
